@@ -33,7 +33,7 @@ import Intunix
 @main
 struct MyApp: App {
     init() {
-        Intunix.initialize(apiKey: "ck_your_client_key", options: IntunixOptions(registerAll: true))
+        Intunix.initialize(apiKey: "int_pk_xxx", options: IntunixOptions(registerAll: true))
     }
     var body: some Scene { WindowGroup { ContentView() } }
 }
